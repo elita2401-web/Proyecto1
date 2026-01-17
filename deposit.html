@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Alke Wallet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="/Assets/css/Style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+
+                <a class="navbar-brand" href="menu.html">
+                    Alke Wallet
+                </a>
+                <button id="logout" class="btn btn-outline-light btn-sm">
+                    Cerrar Sesión
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Depósito</h2>
+
+        <p class="text-muted mb-1">
+            Tipo de cuenta: <strong id="Tipo-cuenta">Corriente</strong>
+        </p>
+        <p class="text-muted mb-1">
+            N° de cuenta: <strong id="numero-cuenta">0000000000</strong>
+        </p>
+
+        <p>
+            Tu saldo disponible es: $<span id="saldo">0</span>
+        </p>
+
+        <form id="deposit-form">
+
+            <div class="mb-3">
+                <label for="monto-deposito">Monto a depositar</label>
+                <input type="number" class="form-control" id="monto-deposito" placeholder="Ej: 50000">
+            </div>
+
+            <button class="btn btn-success w-100">
+                Realizar depósito
+            </button>
+
+            <!-- Mensaje dinámico -->
+            <p id="deposit-msg" class="mt-2 d-none"></p>
+
+        </form>
+
+        <a href="menu.html" class="btn btn-link mt-3">
+            Volver al menú
+        </a>
+    </main>
+
+    <footer class="container py-3 text-center">
+        <small>© 2025 Alke Wallet</small>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/Assets/js/main.js"></script>
+</body>
+
+</html>

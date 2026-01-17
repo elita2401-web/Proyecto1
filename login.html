@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Alke Wallet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="/Assets/css/Style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    Alke Wallet
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="row justify-content-center">
+            <div class="col-md-4">
+                <h2>Iniciar sesión</h2>
+
+                <div id="login-success" class="alert alert-success d-none" role="alert">
+                    ¡Bienvenido/a! Serás redirigido al menú principal.
+                </div>
+
+                <div id="login-error" class="alert alert-danger d-none" role="alert">
+                    Usuario o contraseña incorrectos.
+                </div>
+                <form id="login-form">
+
+                    <div class="mb-3">
+                        <label for="usuario">Usuario</label>
+                        <input type="text" class="form-control" id="usuario">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="password">Contraseña</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 mb-2">
+                        Ingresar
+                    </button>
+
+                    <a href="register.html" class="btn btn-secondary w-100">
+                        Registrarse
+                    </a>
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container py-3 text-center">
+        <small>© 2025 Alke Wallet</small>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/Assets/js/main.js"></script>
+</body>
+
+</html>
